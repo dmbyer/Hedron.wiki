@@ -1,0 +1,5 @@
+Welcome to the Hedron wiki!
+
+This project is built in C# targeting .NET Core 3.1. It leverages Blazor as an HTML front-end for content editing and eventually in-browser connections. This project relies on Newtonsoft.Json for data persistence but could possibly be migrated to Entity Framework. This is a text-based Multi User Dimension where players can enjoy an immersive role-play/adventuring experience. This project is open to collaborators and has an associated Discord server.
+
+This wiki will be updated to describe the overall architecture of the application, as well as how to expand on certain key elements (e.g. commands, skills). This game will be publicized by the original creator with a unique world of content for play, with the backing code being available as open source to share with the world.
